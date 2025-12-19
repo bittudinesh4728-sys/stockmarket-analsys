@@ -529,8 +529,3 @@ The Stock Market Price Analyzer stands as a testament to the power of modern dat
 
 ---
 
-**Version**: 1.0.0  
-**Last Updated**: November 2024  
-**Author**: Stock Market Analyzer Development Team  
-**License**: MIT License  
-**Contact**: support@stockanalyzer.com
